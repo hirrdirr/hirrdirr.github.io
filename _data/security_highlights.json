@@ -1,5 +1,5 @@
 {
-  "digest_date": "2026-11-27",
+  "digest_date": "2026-11-28",
   "articles": [
     {
       "source": "CERT-SE",
@@ -8,9 +8,9 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/air-force-red-blue-2.jpg"
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/pcloud-logo.jpg"
     },
     {
       "source": "Malwarebytes",
@@ -20,9 +20,9 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "image": "https://www.bleepstatic.com/content/posts/2026/11/23/ispsystem-vm.jpg"
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/bostonscientific.jpg"
     }
   ]
 }
