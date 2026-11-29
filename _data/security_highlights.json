@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-11-28",
+  "digest_date": "2026-11-29",
   "articles": [
     {
-      "source": "CERT-SE",
-      "title": "NCSC – CERT-SE veckobrev v.48",
-      "url": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html"
+      "source": "BleepingComputer",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "image": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg"
+    },
+    {
+      "source": "SANS ISC Diary",
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33544"
     },
     {
       "source": "BleepingComputer",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/pcloud-logo.jpg"
-    },
-    {
-      "source": "Malwarebytes",
-      "title": "Drupal sites are being hijacked, and a follow-up flaw is already under attack",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/Drupal_logo.png"
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg"
     },
     {
       "source": "BleepingComputer",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/bostonscientific.jpg"
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/malware.jpg"
     }
   ]
 }
