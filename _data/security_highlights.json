@@ -1,27 +1,28 @@
 {
-  "digest_date": "2026-11-30",
+  "digest_date": "2026-12-02",
   "articles": [
     {
-      "source": "CERT-SE",
-      "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
-      "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html"
-    },
-    {
       "source": "BleepingComputer",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/wordpressrockets.jpg"
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Docker.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Hackers trigger password resets in College Board breach",
-      "url": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/College_Board_logo.png"
+      "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
+      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Meta_smart_glasses.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33556"
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33564"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg"
     }
   ]
 }
