@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-02",
+  "digest_date": "2026-12-03",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Docker.jpg"
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/osaic.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
-      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Meta_smart_glasses.png"
+      "title": "21 critical vulnerabilities in the latest Chrome update",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Chrome-1200.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-      "url": "https://isc.sans.edu/diary/rss/33564"
+      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33546"
     },
     {
       "source": "BleepingComputer",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg"
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
     }
   ]
 }
