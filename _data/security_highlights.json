@@ -1,27 +1,29 @@
 {
-  "digest_date": "2026-12-05",
+  "digest_date": "2026-12-06",
   "articles": [
     {
-      "source": "CERT-SE",
-      "title": "NCSC – CERT-SE veckobrev v.49",
-      "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html"
+      "source": "BleepingComputer",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg"
     },
     {
       "source": "BleepingComputer",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg"
-    },
-    {
-      "source": "Malwarebytes",
-      "title": "Extortion gang emails LifeStance patients a link to leaked data",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/lifestance-health.jpg"
-    },
-    {
-      "source": "SANS ISC Diary",
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33576"
     }
   ]
 }
