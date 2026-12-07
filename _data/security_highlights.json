@@ -1,29 +1,27 @@
 {
-  "digest_date": "2026-12-06",
+  "digest_date": "2026-12-07",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
+      "source": "Malwarebytes",
+      "title": "Your bank may have sent your SSN to Reddit and X",
+      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/04/Social_Security_Number.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg"
+      "source": "SANS ISC Diary",
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33580"
     },
     {
-      "source": "BleepingComputer",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg"
+      "source": "CISA KEV (nyligen tillagda)",
+      "title": "CVE-2026-145693 — Microsoft Exchange Server",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
   ]
 }
