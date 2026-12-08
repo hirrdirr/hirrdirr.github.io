@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-07",
+  "digest_date": "2026-12-08",
   "articles": [
     {
+      "source": "CERT-SE",
+      "title": "Kritisk sårbarhet i Microsoft Exchange",
+      "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html"
+    },
+    {
       "source": "BleepingComputer",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg"
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Your bank may have sent your SSN to Reddit and X",
-      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/04/Social_Security_Number.jpg"
+      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/TeamViewer_logo.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33580"
-    },
-    {
-      "source": "CISA KEV (nyligen tillagda)",
-      "title": "CVE-2026-145693 — Microsoft Exchange Server",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33586"
     }
   ]
 }
