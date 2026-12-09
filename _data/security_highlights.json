@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-08",
+  "digest_date": "2026-12-09",
   "articles": [
     {
       "source": "CERT-SE",
-      "title": "Kritisk sårbarhet i Microsoft Exchange",
-      "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html"
+      "title": "MISP-SE öppnar dörrarna för privat sektor",
+      "url": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html"
     },
     {
       "source": "BleepingComputer",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg"
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/TeamViewer_logo.png"
+      "title": "Chrome update fixes six critical vulnerabilities",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Chrome-1200.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-      "url": "https://isc.sans.edu/diary/rss/33586"
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592"
     }
   ]
 }
