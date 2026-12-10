@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-09",
+  "digest_date": "2026-12-10",
   "articles": [
     {
       "source": "CERT-SE",
-      "title": "MISP-SE öppnar dörrarna för privat sektor",
-      "url": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html"
+      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
+      "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html"
     },
     {
       "source": "BleepingComputer",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg"
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Chrome update fixes six critical vulnerabilities",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Chrome-1200.png"
+      "title": "Cyberattacks hit unemployment systems in at least 17 US states",
+      "url": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/us-dept-of-labor.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592"
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33600"
     }
   ]
 }
