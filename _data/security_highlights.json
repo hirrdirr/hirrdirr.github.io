@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-10",
+  "digest_date": "2026-12-11",
   "articles": [
     {
       "source": "CERT-SE",
-      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
-      "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html"
+      "title": "Allvarlig sårbarhet i Microsoft IIS",
+      "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html"
     },
     {
       "source": "BleepingComputer",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg"
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Cyberattacks hit unemployment systems in at least 17 US states",
-      "url": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/us-dept-of-labor.jpg"
+      "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Nestle_logo.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33600"
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33616"
     }
   ]
 }
