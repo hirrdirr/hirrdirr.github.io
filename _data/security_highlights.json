@@ -1,5 +1,5 @@
 {
-  "digest_date": "2026-12-11",
+  "digest_date": "2026-12-12",
   "articles": [
     {
       "source": "CERT-SE",
@@ -8,9 +8,9 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg"
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg"
     },
     {
       "source": "Malwarebytes",
