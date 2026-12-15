@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-13",
+  "digest_date": "2026-12-15",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg"
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg"
+    },
+    {
+      "source": "Malwarebytes",
+      "title": "Gift card outages leave some families unable to pay for groceries",
+      "url": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/gift-cards-attack-1.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618"
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622"
     },
     {
       "source": "BleepingComputer",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg"
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg"
     }
   ]
 }
