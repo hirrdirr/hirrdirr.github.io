@@ -1,28 +1,27 @@
 {
-  "digest_date": "2026-12-15",
+  "digest_date": "2026-12-16",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg"
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Gift card outages leave some families unable to pay for groceries",
-      "url": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/gift-cards-attack-1.jpg"
+      "title": "Why you shouldn’t leave kids alone with AI chatbots",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Child_and_AI.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "url": "https://isc.sans.edu/diary/rss/33622"
+      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg"
+      "source": "CISA KEV (nyligen tillagda)",
+      "title": "CVE-2026-142119 — ONLYOFFICE Workspace",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
   ]
 }
