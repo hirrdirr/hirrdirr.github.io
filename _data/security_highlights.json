@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-16",
+  "digest_date": "2026-12-17",
   "articles": [
     {
+      "source": "CERT-SE",
+      "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
+      "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+    },
+    {
       "source": "BleepingComputer",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg"
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Why you shouldn’t leave kids alone with AI chatbots",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Child_and_AI.png"
+      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Hostelworld_logo.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628"
-    },
-    {
-      "source": "CISA KEV (nyligen tillagda)",
-      "title": "CVE-2026-142119 — ONLYOFFICE Workspace",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596"
     }
   ]
 }
