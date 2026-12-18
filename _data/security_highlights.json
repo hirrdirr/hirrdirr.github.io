@@ -1,27 +1,27 @@
 {
-  "digest_date": "2026-12-17",
+  "digest_date": "2026-12-18",
   "articles": [
     {
       "source": "CERT-SE",
-      "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
-      "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html"
+      "title": "NCSC – CERT-SE veckobrev v.51",
+      "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
     },
     {
       "source": "BleepingComputer",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg"
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Hostelworld_logo.png"
+      "title": "US states sue AI giants to force stronger safety measures",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/AI_Danger.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596"
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33640"
     }
   ]
 }
