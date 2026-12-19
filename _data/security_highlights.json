@@ -1,5 +1,5 @@
 {
-  "digest_date": "2026-12-18",
+  "digest_date": "2026-12-19",
   "articles": [
     {
       "source": "CERT-SE",
@@ -8,15 +8,15 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg"
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "US states sue AI giants to force stronger safety measures",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/AI_Danger.png"
+      "title": "A not-so-secret key exposed every Govee smart device on the planet",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/govee-1.jpg"
     },
     {
       "source": "SANS ISC Diary",
