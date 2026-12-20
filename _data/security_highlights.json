@@ -1,27 +1,17 @@
 {
-  "digest_date": "2026-12-19",
+  "digest_date": "2026-12-20",
   "articles": [
     {
-      "source": "CERT-SE",
-      "title": "NCSC – CERT-SE veckobrev v.51",
-      "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html"
+      "source": "BleepingComputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg"
     },
     {
       "source": "BleepingComputer",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg"
-    },
-    {
-      "source": "Malwarebytes",
-      "title": "A not-so-secret key exposed every Govee smart device on the planet",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/govee-1.jpg"
-    },
-    {
-      "source": "SANS ISC Diary",
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33640"
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg"
     }
   ]
 }
