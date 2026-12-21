@@ -1,17 +1,28 @@
 {
-  "digest_date": "2026-12-20",
+  "digest_date": "2026-12-21",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg"
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg"
+    },
+    {
+      "source": "Malwarebytes",
+      "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2025/07/Healthcare-Data-Searchbox.jpg"
+    },
+    {
+      "source": "SANS ISC Diary",
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33644"
     },
     {
       "source": "BleepingComputer",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg"
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Eurostar-hero.jpg"
     }
   ]
 }
