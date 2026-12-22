@@ -1,28 +1,27 @@
 {
-  "digest_date": "2026-12-21",
+  "digest_date": "2026-12-22",
   "articles": [
     {
+      "source": "CERT-SE",
+      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
+      "url": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html"
+    },
+    {
       "source": "BleepingComputer",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg"
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2025/07/Healthcare-Data-Searchbox.jpg"
+      "title": "Yazio breach exposes deeply personal data of millions of users",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/yazio-app.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/Eurostar-hero.jpg"
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648"
     }
   ]
 }
