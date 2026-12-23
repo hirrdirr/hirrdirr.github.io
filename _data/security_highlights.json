@@ -1,5 +1,5 @@
 {
-  "digest_date": "2026-12-22",
+  "digest_date": "2026-12-23",
   "articles": [
     {
       "source": "CERT-SE",
@@ -8,20 +8,20 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg"
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Yazio breach exposes deeply personal data of millions of users",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/yazio-app.jpg"
+      "title": "Apple fixes exploited iPhone flaw in latest security update",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33648"
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650"
     }
   ]
 }
