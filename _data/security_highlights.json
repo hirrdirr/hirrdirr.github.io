@@ -1,27 +1,28 @@
 {
-  "digest_date": "2026-12-23",
+  "digest_date": "2026-12-24",
   "articles": [
     {
-      "source": "CERT-SE",
-      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
-      "url": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html"
-    },
-    {
       "source": "BleepingComputer",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg"
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Apple fixes exploited iPhone flaw in latest security update",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg"
+      "title": "How to set up your new phone safely this Christmas",
+      "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/set-up-new-phone.jpg"
     },
     {
       "source": "SANS ISC Diary",
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33650"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg"
     }
   ]
 }
