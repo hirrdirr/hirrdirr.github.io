@@ -1,11 +1,11 @@
 {
-  "digest_date": "2026-12-24",
+  "digest_date": "2026-12-25",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg"
     },
     {
       "source": "Malwarebytes",
@@ -15,14 +15,14 @@
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33650"
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654"
     },
     {
       "source": "BleepingComputer",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg"
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg"
     }
   ]
 }
