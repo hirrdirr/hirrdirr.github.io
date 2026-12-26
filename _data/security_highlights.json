@@ -1,28 +1,16 @@
 {
-  "digest_date": "2026-12-25",
+  "digest_date": "2026-12-26",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg"
-    },
-    {
-      "source": "Malwarebytes",
-      "title": "How to set up your new phone safely this Christmas",
-      "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/set-up-new-phone.jpg"
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg"
     },
     {
       "source": "SANS ISC Diary",
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg"
     }
   ]
 }
