@@ -1,16 +1,28 @@
 {
-  "digest_date": "2026-12-26",
+  "digest_date": "2026-12-27",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg"
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-      "url": "https://isc.sans.edu/diary/rss/33654"
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg"
     }
   ]
 }
