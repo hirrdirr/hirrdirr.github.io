@@ -1,11 +1,17 @@
 {
-  "digest_date": "2026-12-27",
+  "digest_date": "2026-12-28",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg"
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg"
+    },
+    {
+      "source": "Malwarebytes",
+      "title": "2026: The year cybercriminals hired an AI workforce",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/agent_workforce.png"
     },
     {
       "source": "SANS ISC Diary",
@@ -14,15 +20,9 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg"
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg"
     }
   ]
 }
