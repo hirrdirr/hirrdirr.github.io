@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-28",
+  "digest_date": "2026-12-29",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg"
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/anthropic.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "2026: The year cybercriminals hired an AI workforce",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/agent_workforce.png"
+      "title": "If your phone is lost or stolen, do these 5 things first",
+      "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/forgotten_phone.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "url": "https://isc.sans.edu/diary/rss/33656"
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658"
     },
     {
       "source": "BleepingComputer",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg"
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg"
     }
   ]
 }
