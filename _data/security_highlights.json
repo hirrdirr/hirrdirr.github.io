@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-29",
+  "digest_date": "2026-12-30",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/anthropic.jpg"
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/browser-attacks.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "If your phone is lost or stolen, do these 5 things first",
-      "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/forgotten_phone.png"
+      "title": "5 hard lessons in cybersecurity from 2026",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/2026-lessons.jpg"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33658"
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33660"
     },
     {
       "source": "BleepingComputer",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg"
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg"
     }
   ]
 }
