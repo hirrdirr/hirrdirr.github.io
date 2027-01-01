@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-31",
+  "digest_date": "2027-01-01",
   "articles": [
     {
       "source": "BleepingComputer",
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Document_triggers_terminal.jpg"
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/apple-raining.jpg"
     },
     {
       "source": "Malwarebytes",
-      "title": "Encryption in 2027: How safe is your data?",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/encryption-padlock.jpg"
+      "title": "The 30-minute New Year security reset",
+      "url": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/2027_New_Year.png"
     },
     {
       "source": "SANS ISC Diary",
-      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33664"
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666"
     },
     {
       "source": "BleepingComputer",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg"
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
     }
   ]
 }
