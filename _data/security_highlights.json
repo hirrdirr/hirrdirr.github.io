@@ -1,5 +1,5 @@
 {
-  "digest_date": "2027-01-01",
+  "digest_date": "2027-01-02",
   "articles": [
     {
       "source": "BleepingComputer",
@@ -17,12 +17,6 @@
       "source": "SANS ISC Diary",
       "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
       "url": "https://isc.sans.edu/diary/rss/33666"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg"
     }
   ]
 }
